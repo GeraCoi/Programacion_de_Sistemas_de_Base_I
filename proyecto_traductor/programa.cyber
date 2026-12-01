@@ -1,0 +1,7 @@
+// Programa de prueba CyberScript
+entero copias = 4;
+flotante precio = 2.50;
+flotante total = copias * precio;
+
+imprimir("Total a cobrar:");
+cobrar(total);
